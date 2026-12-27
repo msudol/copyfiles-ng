@@ -16,7 +16,7 @@
   "author": "msudol",
   "license": "MIT",
   "dependencies": {
-    "glob": "^13.0.7",
+    "glob": "^15.0.16",
     "minimatch": "^11.0.28",
     "mkdirp": "^3.0.1",
     "noms": "0.0.0",
