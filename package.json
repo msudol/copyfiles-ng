@@ -1,11 +1,14 @@
 {
   "name": "copyfiles-ng",
-  "version": "2.4.9",
+  "version": "2.5.0",
   "description": "Actively maintained fork of copyfiles with security fixes and modern dependency support",
   "main": "index.js",
+  "files": [
+    "index.js"
+  ],
   "bin": {
-    "copyfiles-ng": "./copyfiles",
-    "copyup-ng": "./copyfiles"
+    "copyfiles-ng": "copyfiles",
+    "copyup-ng": "copyfiles"
   },
   "scripts": {
     "test": "tape test/test.*.js | tap-mocha-reporter spec"
@@ -13,21 +16,21 @@
   "author": "msudol",
   "license": "MIT",
   "dependencies": {
-    "glob": "^13.0.0",
-    "minimatch": "^10.2.6",
+    "glob": "^15.0.16",
+    "minimatch": "^11.0.28",
     "mkdirp": "^3.0.1",
     "noms": "0.0.0",
-    "through2": "^4.0.2",
+    "through2": "^5.0.15",
     "untildify": "^6.0.0",
-    "yargs": "^18.2.0"
+    "yargs": "^18.2.1"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/msudol/copyfiles-ng.git"
+    "url": "git+https://github.com/msudol/copyfiles-ng.git"
   },
   "devDependencies": {
-    "rimraf": "^6.1.3",
+    "rimraf": "^6.1.6",
     "tap-mocha-reporter": "^5.0.4",
-    "tape": "^5.10.2"
+    "tape": "^5.11.0"
   }
 }
